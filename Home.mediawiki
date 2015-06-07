@@ -1,0 +1,10 @@
+Welcome to the Flare wiki!
+
+
+Header One
+
+Body one
+
+Header Two
+
+Body Two
